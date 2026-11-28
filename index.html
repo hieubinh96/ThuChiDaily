@@ -505,9 +505,9 @@ function switchView(v) {
 // ============ THÊM ============
 function addEntry() {
   const amount = parseAmount(document.getElementById('amount').value);
-  const note = document.getElementById('note').value.
+  const note = document.getElementById('note').value.trim();
   const date = document.getElementById('date').value || todayStr();
-  
+
   if (!amount || amount <= 0) { showToast('⚠️ Nhập số tiền trước đã!', true); return; }
 
   entries.push({
